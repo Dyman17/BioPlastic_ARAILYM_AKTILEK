@@ -1,0 +1,13 @@
+.git
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+dataset
+train
+valid
+test
+runs
+yolov8n.pt
